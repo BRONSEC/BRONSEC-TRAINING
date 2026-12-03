@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>BRONSEC Cyber Lab</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f1f3f4;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+    }
+    .card {
+      background: white;
+      padding: 32px;
+      width: 320px;
+      border-radius: 12px;
+      text-align: center;
+      box-shadow: 0 3px 15px #ccc;
+    }
+    input {
+      box-sizing: border-box;
+      width: 100%;
+      padding: 12px;
+      margin: 8px 0;
+    }
+    button {
+      padding: 12px 18px;
+      background: #1967d2;
+      color: white;
+      border: 0;
+      border-radius: 5px;
+    }
+    .notice {
+      font-size: 12px;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <h1>BRONSEC</h1>
+    <h2>Security Awareness Lab</h2>
+    <p>Gmail-style security awareness demonstration</p>
+
+    <form id="training-form">
+      <label for="training-email">Training email</label>
+      <input id="training-email" type="email"
+        placeholder="student@example.com" required>
+
+      <label for="training-password">Dummy training password</label>
+      <input id="training-password" type="password"
+        placeholder="Use a fictional password" required>
+
+      <button type="submit">Run training test</button>
+    </form>
+
+    <p class="notice">
+      BRONSEC training simulation. Not affiliated with Google.
+      Never enter real passwords or OTPs.
+    </p>
+    <p id="result"></p>
+  </main>
+
+  <script>
+    document.getElementById("training-form").addEventListener("submit", function(event) {
+      event.preventDefault();
+      document.getElementById("result").textContent =
+        "Training complete. No credentials were sent or stored.";
+      document.getElementById("training-form").reset();
+    });
+  </script>
+</body>
+</html>
